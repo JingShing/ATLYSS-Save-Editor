@@ -1,5 +1,6 @@
 English | [繁體中文](README_TCH.md)
-# [Online Preview](https://jingshing.github.io/ATLYSS-Save-Editor/)
+# [Online Instructions](https://jingshing.github.io/ATLYSS-Save-Editor/)
+# [Online Preview](https://jingshing.github.io/ATLYSS-Save-Editor/atlyss_save_editor.html)
 # ATLYSS Save Editor  
 ## Update
 
