@@ -17,7 +17,7 @@ version update: add new version item to new [item config](https://github.com/Jin
 ## How to Use  
 * **Remember to back up your save files before proceeding.**  
 
-1. Download [atlyss_save_editor.html](atlyss_save_editor.html) and open it in your browser.  
+1. Download [SaveEditor 2.5 v2.zip](https://github.com/DragosDomini/ATLYSS-Save-Editor-2.0/releases/download/2.5_BETA/Save.Editor.2.5.v.2.zip) and open it in your browser.  
 2. You can change the language by clicking "Select Language."  
 3. *(Optional)* Click "Configuration File" to load a settings file for the save editor.  
 4. Click "Load Folder" to select the save folder for ATLYSS.  
